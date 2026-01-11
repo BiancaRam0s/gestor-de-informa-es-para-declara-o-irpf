@@ -23,7 +23,7 @@ Esta ferramenta foi desenvolvida como parte do desafio da DIO (Digital Innovatio
 
 - Aplicação prática dos conceitos aprendidos nas aulas;  
 - Organização e validação de informações em Excel;    
-- Uso do GitHub como portfólio e versionamento  
+- Uso do GitHub como portfólio e versionamento;  
 
 ---
 
